@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MELODY - Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>🎵 MELODY</h1>
+    <p>Your music, your mood.</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <h2>Discover Music</h2>
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search song or singer..."
+        >
+        <button id="searchButton">Search</button>
+      </div>
+      <p id="message">Search your favourite song 🎧</p>
+    </section>
+
+    <section>
+      <h2 class="section-title">Songs</h2>
+      <div id="songList" class="song-grid"></div>
+    </section>
+  </main>
+
+  <footer class="player">
+    <div class="now-playing">
+      <img id="playerImage"
+        src="https://placehold.co/100x100/292238/ffffff?text=Music"
+        alt="Album cover">
+      <div>
+        <h3 id="playerTitle">Select a song</h3>
+        <p id="playerArtist">Artist name</p>
+        <small id="playerStatus">Not playing</small>
+      </div>
+    </div>
+
+    <audio id="audioPlayer" controls></audio>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
